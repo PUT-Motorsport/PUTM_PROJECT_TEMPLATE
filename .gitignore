@@ -1,22 +1,52 @@
 # LTspice
-/documentation/*.log
-/documentation/*.raw
+/documentation/**/*.log
+/documentation/**/*.raw
 
 # STM32CubeIDE
-/firmware/.metadata/
-/firmware/.settings/
-/firmware/[Rr]elease/
-/firmware/[Dd]ebug/
-/firmware/*.launch
+/firmware/**/.metadata/
+/firmware/**/.settings/
+/firmware/**/[Rr]elease/
+/firmware/**/[Dd]ebug/
+/firmware/**/*.launch
+
+# CMake
+/firmware/**/CMakeLists.txt.user
+/firmware/**/CMakeCache.txt
+/firmware/**/CMakeFiles
+/firmware/**/CMakeScripts
+/firmware/**/Testing
+/firmware/**/Makefile
+/firmware/**/cmake_install.cmake
+/firmware/**/install_manifest.txt
+/firmware/**/compile_commands.json
+/firmware/**/CTestTestfile.cmake
+/firmware/**/_deps
+/firmware/**/CMakeUserPresets.json
+/firmware/**/build
+/firmware/**/mx.scratch
 
 # KiCad
-/hardware/*-backups/
-/hardware/*.kicad_prl
-/hardware/fp-info-cache
-/hardware/\#auto_saved_files\#
-
-# Interactive HTML BOM
-/hardware/bom/
+/hardware/**/*-backups/
+/hardware/**/.history/
+/hardware/**/*-bak
+/hardware/**/*.lck
+/hardware/**/*.kicad_prl
+/hardware/**/\#auto_saved_files\#
+/hardware/**/_autosave-*
+/hardware/**/fp-info-cache
 
 # Fabrication Toolkit
 /hardware/production/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Editor (per-user)
+/firmware/**/cmake/.vscode/
+
+# System
+Thumbs.db
+desktop.ini
+*.swp

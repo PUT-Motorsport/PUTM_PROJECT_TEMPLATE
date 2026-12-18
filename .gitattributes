@@ -1,0 +1,15 @@
+# Default autodetection
+* text=auto eol=lf
+
+# Windows scripts
+*.ps1 text eol=crlf
+*.bat text eol=crlf
+*.cmd text eol=crlf
+
+# Binary files: no line-ending conversion
+*.[pP][dD][fF]      binary
+*.[pP][nN][gG]      binary
+*.[jJ][pP][gG]      binary
+*.[jJ][pP][eE][gG]  binary
+*.zip               binary
+*.7z                binary 
